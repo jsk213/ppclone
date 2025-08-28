@@ -1,0 +1,1 @@
+Fonctions utilitaires comme le formatage monétaire.
